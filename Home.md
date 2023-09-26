@@ -24,7 +24,7 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `>`  | Decrement channel's current octave.  |
 | `[X`  | Loop leading commands `X` times. End loop with `]`. You _cannot_ nest loops. No parameter implies one loop. |
 | `]`  | End loop.  |
-| `$X`  | Set main loop for X channel.  |
+| `$X`  | Set main loop for `X` channel.  |
 | `vX,Y`  | Set channel volume envelope. `X` for starting volume (0, 15), `Y` for decay (-7, 7).  |
 | `tX`  | Set song tempo to `X`. |
 | `kX`  | Set channel pitch offset to `X`. Must be a positive number.|

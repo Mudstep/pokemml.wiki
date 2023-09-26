@@ -2,6 +2,8 @@
 
 pokemml is a tool for converting a custom mml format to the pokecrystal music macro format. This allows for easier readability and editing for pokecrystal music-writing. 
 
+It is recommended to read the [documentation](https://github.com/pret/pokecrystal/blob/master/docs/music_commands.md) on the pokecrystal music macro format, for pokemml is heavily based on the format.
+
 # Commands
 
 Below is a list of all currently-implemented commands for the pokemml mml format:
@@ -41,6 +43,7 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `8.` | Dotted Eighth Note |
 | `8.` | Eighth Note |
 | `16` | Sixteenth Note |
+
 Triplets are not currently supported.
 
 ###  Duty Cycle

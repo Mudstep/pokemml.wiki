@@ -31,6 +31,20 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `(X`  | Set channel's `X` subroutine. All leading notes within parenthesis will be included in the subroutine. End subroutine with `)`. Should be placed at the very end of the channel.|
 | `)`  | End subroutine.|
 
+The following commands do not have a pokemml equivalent yet:
+| Command
+| - |
+|square_note|
+|noise_note|
+|transpose|
+|pitch_sweep|
+|duty_cycle_pattern|
+|toggle_sfx|
+|pitch_slide|
+|force_stereo_panning|
+
+They are currently being implemented.
+
 # Constants
 ### Notelengths
 | MML Value | Notelength |

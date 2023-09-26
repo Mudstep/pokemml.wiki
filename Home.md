@@ -4,14 +4,14 @@ pokemml is a tool for converting a custom mml format to the pokecrystal music ma
 
 It is recommended to read the [documentation](https://github.com/pret/pokecrystal/blob/master/docs/music_commands.md) on the pokecrystal music macro format, for pokemml is heavily based on the format.
 
-# Initializing a channel
+## Initializing a channel
 To initialize a channel, put the [channel index](#channel-indexes) within curly braces: `{1}`
 
 To note the end of a channel, put a semicolon followed by the channel index: `;1`
 
 Everything between the braced index and the semicolon will be a part of the channel.
 
-# Commands
+## Commands
 
 Below is a list of all currently-implemented commands for the pokemml mml format:
 | Command | Info |
@@ -52,7 +52,7 @@ The following pokecrystal commands do not have a pokemml equivalent yet:
 
 They are currently being implemented.
 
-# Constants
+## Constants
 ### Notelengths
 | MML Value | Notelength |
 | - | - |
@@ -83,7 +83,7 @@ Triplets are not currently supported.
 | `2` | 50% |
 | `3` | 75% |
 
-# Subroutines
+## Subroutines
 Subroutines are essentially the pokecrystal music equivalent of functions in programming. These are pre-set patterns that could be called at any time, allowing for optimization, re-usability, and readability.
 
 To create a subroutine, at the end of a channel place the _subroutine id_ and any notes included within parentheses: `(1 o3 r4 c8 d+8 f8 f+8 f8 d+8 c4. > a+16 < d16 c4 r4)`

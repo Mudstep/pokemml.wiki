@@ -4,6 +4,13 @@ pokemml is a tool for converting a custom mml format to the pokecrystal music ma
 
 It is recommended to read the [documentation](https://github.com/pret/pokecrystal/blob/master/docs/music_commands.md) on the pokecrystal music macro format, for pokemml is heavily based on the format.
 
+# Initializing a channel
+To initialize a channel, put the [channel index](#channel-indexes) within curly braces: `{1}`
+
+To note the end of a channel, put a semicolon followed by the channel index: `;1`
+
+Everything between the braced index and the semicolon will be a part of the channel.
+
 # Commands
 
 Below is a list of all currently-implemented commands for the pokemml mml format:
@@ -59,6 +66,14 @@ They are currently being implemented.
 | `16` | Sixteenth Note |
 
 Triplets are not currently supported.
+
+###  Channel Indexes
+| Index | Channel |
+| - | - |
+| `1` | Pulse |
+| `2` | Pulse |
+| `3` | Wave |
+| `4` | Noise |
 
 ###  Duty Cycle
 | MML Value | Notelength |

@@ -32,25 +32,17 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `\|X`   | Set duty cycle to `X` if on channels 1 or 2 ([see duty cycle](#duty-cycle)), or drum/noise set to `X` if on channel 4.|
 | `mX,Y,Z`  | Set channel vibrato. `X` for delay (0, 255), `Y` for amplitude (0, 15), and `Z` for rate (0, 15)|
 | `nX,Y,Z`  | Set channel note type. `X` for note speed (1, 15), `Y` for starting volume (0, 15), and `Z` for decay (-7, 7). If used on Channel 3, `Y` ranges from 0 to 3 (loud to soft), and `Z` is instead used to select the wave type.|
-| `@pX,Y`  | Set song volume for each speaker. `X` for left speaker volume, `Y` for right speaker volume.|
-| `@sX`  | Set drum speed to `X` (1, 15).|
+| `%pX,Y`  | Set song volume for each speaker. `X` for left speaker volume, `Y` for right speaker volume.|
+| `%sX`  | Set drum speed to `X` (1, 15).|
+| `%pX,Y,Z`  | Pitch slide next note over `X` duration to octave `Y` and pitch `Z`. Can only be used by channel 1.|
 | `&X`  | Play channel's `X` subroutine.|
 | `(X`  | Set channel's `X` subroutine. All leading notes within parenthesis will be included in the subroutine. End subroutine with `)`. Should be placed at the very end of the channel.|
 | `)`  | End subroutine.|
-
-The following pokecrystal commands do not have a pokemml equivalent yet:
-| Command
-| - |
-|square_note|
-|noise_note|
-|transpose|
-|pitch_sweep|
-|duty_cycle_pattern|
-|toggle_sfx|
-|pitch_slide|
-|force_stereo_panning|
-
-They are currently being implemented.
+| `?sW,X,Y,Z`  | Play SFX square note of `W` length (0, 255) at initial volume `X` (0, 15), with a decay of `Y` (-7, 7) at a frequency of `Z` (0, 65535). Can only be used by virtual channels 5-8.|
+| `?nW,X,Y,Z`  | Play SFX noise note of `W` length (0, 255) at initial volume `X` (0, 15), with a decay of `Y` (-7, 7) at a frequency of `Z` (0, 255). Can only be used by virtual channels 5-8.|
+| `?pX,Y`  | Set virtual channel 5 pitch sweep properties. `X` for length (0, 15), and `Y` for pitch change (-7, 8). `8` is used in place of `0`.|
+| `?dW,X,Y,Z`  | Set duty cycle pattern for virtual channels 5-6. One cycle is used per frame. Each parameter is a duty cycle ([see duty cycle](#duty-cycle)). |
+| `?fX,Y`  | Set left/right stereo output for each channel, regardless of the user's stereo setting. Parameters are boolean values. `X` is left channel, `Y` is right channel.|
 
 ## Constants
 ### Notelengths
@@ -60,9 +52,11 @@ They are currently being implemented.
 | `2.` | Dotted Half Note |
 | `2` | Half Note |
 | `4.` | Dotted Quarter Note |
+| `3` | Quarter note triplets |
 | `4` | Quarter Note |
 | `8.` | Dotted Eighth Note |
-| `8.` | Eighth Note |
+| `5` | Eighth note triplets |
+| `8` | Eighth Note |
 | `16` | Sixteenth Note |
 
 Triplets are not currently supported.

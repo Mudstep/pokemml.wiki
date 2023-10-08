@@ -34,7 +34,7 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `nX,Y,Z`  | Set channel note type. `X` for note speed (1, 15), `Y` for starting volume (0, 15), and `Z` for decay (-7, 7). If used on Channel 3, `Y` ranges from 0 to 3 (loud to soft), and `Z` is instead used to select the wave type.|
 | `%pX,Y`  | Set song volume for each speaker. `X` for left speaker volume, `Y` for right speaker volume.|
 | `%sX`  | Set drum speed to `X` (1, 15).|
-| `%pX,Y,Z`  | Pitch slide next note over `X` duration to octave `Y` and pitch `Z`. Can only be used by channel 1.|
+| `%mX,Y,Z`  | Pitch slide next note over `X` duration to octave `Y` and pitch `Z`. Can only be used by channel 1.|
 | `&X`  | Play channel's `X` subroutine.|
 | `(X`  | Set channel's `X` subroutine. All leading notes within parenthesis will be included in the subroutine. End subroutine with `)`. Should be placed at the very end of the channel.|
 | `)`  | End subroutine.|

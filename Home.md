@@ -55,7 +55,7 @@ Below is a list of all currently-implemented commands for the pokemml mml format
 | `3` | Quarter Note Triplet |
 | `4` | Quarter Note |
 | `8.` | Dotted Eighth Note |
-| `5` | Eighth Bote Triplet |
+| `5` | Eighth Note Triplet |
 | `8` | Eighth Note |
 | `16` | Sixteenth Note |
 
